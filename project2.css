@@ -1,0 +1,328 @@
+ /* container(1)is html file */
+    /* container(2) */
+.bri{
+    /* background-color: grey; */
+    background-image: url(hy.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    background-position: center;
+   
+}
+.trans{
+    background-color: rgba(0, 0, 0, 0.603);
+    height: 500px;
+    padding-top: 100px;
+}
+.hd{
+    color: white;
+    letter-spacing: 10px;
+    font-size: 100px;
+    font-style: straight;
+    
+}
+.hd2{
+    color: white;
+    font-size:30px;
+    padding: 11px;
+   
+}
+.hd22{
+     font-size: 100px;
+     color: white;
+     letter-spacing: 15px;
+}
+.hd21{
+    color: white;
+    font-size: 26px;
+}
+   /* container(3) */
+.br{
+    /* background-color: black; */
+    height: 300px;
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    background-image: url(uncut-brisket.webp);
+    background-size: cover;
+}
+.lines{
+    height: 2px;
+    width: 50%;
+    background-color: darkgray;
+    margin-top: 20px;
+}
+.lin{
+    height: 2px;
+    width: 80%;
+    background-color: darkgray;
+    margin-top: 20px;
+}
+.smoky{
+    height: 300px;
+    padding: 80px;
+    background-color: rgba(19, 18, 18, 0.983);
+
+}
+  /* container(4) */
+.brii{
+    background-image: url(flat.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 300px 0;
+ }
+.lii{
+    font-size: 25px;
+ }
+     /* container(5) */
+ .cate{
+     background-color: gray;
+    background-image: url(onion.png);
+    height: 600px;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-size: 30px;
+    /* padding: 20px; */
+    width: 100%;
+    padding-top: -200px;
+}
+
+ .overlay{
+    /* background-color: rgba(0, 0, 0, 0.322); */
+    padding: 101px 0;
+ }
+ .round{
+    width: 100px;
+    height: 100px;
+    border: 5px double white;
+    border-radius: 50% ;
+    margin: auto;
+    padding: 20px;
+ }
+ .linee{
+    height: 4px;
+    width: 50%;
+    background-color: white;
+    margin: auto;
+}
+.cat{
+    font-size: 100px;
+     color: white;
+     letter-spacing: 20px;
+}
+.round2{
+    width: 150px;
+    height: 150px;
+    border: 5px double white;
+    border-radius: 50%;
+    margin: auto;
+    padding: 20px;
+    
+ }
+     /* container(6) */
+ .brr2{
+    background-color: white;
+    /* height: 300px; */
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    background-image: url(serves.jpg);
+    background-size: cover;
+}
+.smoky2{
+    height: 300px;
+    padding: 80px;
+    background-color: rgba(251, 250, 250, 0.792);
+
+}
+ .ly{
+    font-size: 25px;
+    color: black;
+ }
+    /* container(7) */
+.when{
+    background-image: url(hi.webp);
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+}
+.w1{
+    color: white;
+    text-align: center;
+    font-size: 60px;
+    letter-spacing:5px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.w2{
+    color: white;
+    text-align: center;
+    font-size: 22px;
+}
+.lik{
+    height: 3px;
+    width: 50%;
+    background-color: white;
+    margin: auto;
+}
+    /* container(8) */
+.cup{
+    background-image: url(istockphoto-1184016565-612x612.jpg);
+    background-position: top;
+    height:600px;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-size: 30px;
+    padding: 20px;
+    width: 100%;
+    padding-top: 100px;
+}
+.round3{
+    width: 100px;
+    height: 100px;
+    border: 5px double white;
+    border-radius: 50%;
+    margin: auto;
+    padding: 20px;
+    
+ }
+ .cap{
+    font-size: 60px;
+    letter-spacing: 4px;
+ }
+ .cap2{
+    font-size: 25px;
+    letter-spacing:2PX ;
+ }
+     /* container(9) */
+ .ki{
+    background-color: rgba(233, 111, 11, 0.664);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 100px;
+    background-image: url(happy-famil.webp);
+    background-size: cover;
+    background-position: center;
+}
+.smoky3{
+    height: 300px;
+    padding: 80px;
+    background-color: rgb(251, 250, 250);
+
+}
+.inboxes{
+padding: 30px 0;
+ font-size: 18px;
+}
+     /* container(10) */
+.parents{
+    background-image: url(KIT.jpg);
+    /* height: 450px; */
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    color: white;
+}
+.Overlayyy{
+    /* padding: 101px 0; */
+    background-color: rgba(0, 0, 0, 0.466);
+    /* height: 200px; */
+    padding: 150px 0;
+}
+.yes{
+    font-size: 20px;
+}
+.no{
+    letter-spacing: 5px;
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: azure;
+}
+.ley{
+    height: 4px;
+    width: 35%;
+    background-color: white;
+    margin: auto;
+
+}
+.overlays{
+    background-color: rgba(0, 0, 0, 0.752);
+    
+}
+  /* container(11) */
+.box{
+    
+    /* background-color: rgb(255, 255, 255); */
+    /* height: 150px; */
+    /* text-align: center; */
+}
+.boxes{
+    background-image: url(river.png);
+    background-size: cover;
+    width: 250px;
+    height: 200px;
+
+}
+.last{
+    background-color: rgb(75, 69, 69);
+    min-height: 300px;
+    padding: 30px;
+}
+.ovrly{
+    background-color: rgba(0, 0, 0, 0.413);
+    height: 200px;
+    padding-top: 50px;
+}
+.box ul{
+    list-style-type: none;
+}
+.icn{
+    color:rgb(161, 152, 55);
+}
+.dark{
+background-color: rgb(8, 8, 8);
+padding: 5px;
+}
+.fb{
+    float: right;
+    margin: 10px;
+}
+.f{
+    float: right;
+ 
+   margin: 10px;
+}
+.fbb{
+    float: right;
+      margin: 10px;
+}
+.fb2{
+    float: right;
+      margin: 10px;
+}
+.LI{
+    color: rgb(39, 39, 33);
+    /* text-decoration: none; */
+}
+.hell{
+    background-color: rgb(180, 169, 70);
+    font-size: 20px;
+}
+@media(max-width:768px){
+    .bx1{
+        text-align: center;
+        margin-top: 10px;
+    }
+    .boxes{
+        margin: auto;
+    }
+    .cat{
+    font-size: 50px;
+    
+}
+}
